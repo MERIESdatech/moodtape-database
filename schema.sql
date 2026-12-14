@@ -28,7 +28,7 @@ CREATE TABLE morceaux (
     artiste VARCHAR(150) NOT NULL,
     genre VARCHAR(50) NOT NULL,
     duree_sec INT NOT NULL,
-    annee_sortie YEAR
+    annee_sortie YEAR,
     num_ecoutes INT DEFAULT 0,
     date_ajout DATE DEFAULT (CURRENT_DATE),
     playlist INT NOT NULL,
