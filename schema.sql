@@ -39,3 +39,6 @@ CREATE TABLE morceaux (
     ON DELETE CASCADE
 
 );
+
+-- check morceaux table
+DESCRIBE morceaux;
