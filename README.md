@@ -11,7 +11,6 @@ Each playlist has a mood (Study, Gym, Chill, Road Trip or Party) and can contain
 <img src="./database/moodtape-erd.svg" width="100%" alt="Moodtape Database Diagram">
 </div>
 
-[View diagram on dbdiagram.io](https://dbdiagram.io/d/6b1fd84233771ee63bca07d8)
 
 ## Technologies
 
