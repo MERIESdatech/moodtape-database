@@ -34,6 +34,9 @@ Moodtape/
 ├── database/
 │   └── moodtape-erd.svg
 ├── schema.sql
+├── crud.sql
+├── seed.sql
+├── queries.sql
 └── README.md
 ```
 
